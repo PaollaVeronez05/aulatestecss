@@ -1,0 +1,20 @@
+#principal{
+    background-color: rgb(160, 89, 236);
+    height: 500px;
+    display: flex;  /* para chamar o flebox*/
+    /* direção dos itens do conteiner*/
+    flex-direction: column;
+    /* quebra dos itens do conteiner*/
+    flex-wrap: nowrap;
+    /*distribuição horizontal dos inten do conteiner*/
+    justify-content: flex-start;
+    /*distribuição vertical dos intens do conteiner*/
+    align-items: center;
+}
+ .item{
+    width: 100px;
+    color: rgb(0, 0, 0);
+    background-color: white;
+    margin: 5px;
+    padding: 7px;
+ }

@@ -1,0 +1,100 @@
+.conteiner{
+     display: grid ; /* Ativa o layout em grade(css grid) */
+     height: 100vh; /*  OCUPA 100% da página*/
+     /* Criar 4 colunas iguais(con 1 fr , 1 fração de espaço disponivel */
+
+     grid-template-columns: 1fr 1fr 1fr 1fr;
+     /* definir 4 linhas com alturas proporcionais
+      -0,2 fr = Linha pequena
+      - 0,8 fr = Linha menor
+      - 1,2 Fr = Linha média
+      -1,5 Fr = Linha Maior */
+
+      grid-template-rows: 0.2fr 1.5fr 1.2fr 0.2fr;
+
+      grid-template-areas:
+      
+      
+      
+      "nav nav nav nav" /* a nav oculta toda as 4 colunas*/
+      "sidebar main main main" /* Linha 2 side oculpa 1 coluna,main as outras 3*/
+      "sidebar Content1 Content2 Content3"
+      "sidebar Footer Footer Footer";
+      gap: 0.2rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      font-size: 14px;
+      text-align: center;
+      font-family: Arial, Helvetica, sans-serif;
+ 
+}
+
+nav{
+    background: #a7ffeb; /* cor de fundo*/
+    border-radius: 5px; /* Cantos arredondados 8*/
+    padding-top: 5px; /* Espaço interno do topo*/
+    grid-area: nav; /* associa o elemento a nab do grid*/
+    
+
+    
+}
+
+main{
+    background: #84ffff;
+    border-radius: 5px;
+    padding-top: 5px;
+    grid-area: main;
+
+}
+#sidebar{
+    background: #18ffff;
+    border-radius: 5px;
+    padding-top: 5px;
+    grid-area:sidebar; 
+}
+
+#Content1{
+    background: #6fffd2;
+    border-radius: 5px;
+    padding-top: 5px;
+    grid-area:Content1;
+}
+#Content2{
+    background: #64ffba;
+    border-radius: 5px;
+    padding-top: 5px;
+    grid-area:Content2;
+}
+#Content3{
+    background: #73ffba;
+    border-radius: 5px;
+    padding-top: 5px;
+    grid-area:Content3;
+}
+
+footer{
+    background: #1de9b6;
+    border-radius: 5px;
+    padding-top: 5px;
+    grid-area:Footer;
+}
+
+@media only screen and (max-width:550px){
+    .conteiner{
+
+        grid-template-columns: 1fr;
+        grid-template-rows:0.20fr 0.10fr 2.2fr 5.2fr 5.2fr 5.0fr  ;
+        grid-template-areas: 
+        "nav"
+        "sidebar"
+        "main"
+        "Content1"
+        "Content2"
+        "Content3"
+        "Footer";
+
+
+    }
+}
+
+
